@@ -1,5 +1,7 @@
 # Maveric GTM & Solution Workbench
 
+**Live demo (static / offline mode):** https://saumyajitghosh-collab.github.io/maveric-gtm-workbench/ — the optional AI Analyst needs the local Node server described below.
+
 Independent discussion prototype for the **Platform GTM & Solution Consulting Lead** role. Not an official Maveric product or an integration with its internal platforms. Uses a Maveric-inspired blue, white and magenta palette; no official logo asset.
 
 ## Run immediately
