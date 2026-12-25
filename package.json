@@ -1,0 +1,1 @@
+{"name":"maveric-gtm-workbench","version":"1.0.0","private":true,"description":"Independent platform GTM and solution consulting prototype","scripts":{"start":"node server.js","test":"node --test test.js"},"engines":{"node":">=18"}}
